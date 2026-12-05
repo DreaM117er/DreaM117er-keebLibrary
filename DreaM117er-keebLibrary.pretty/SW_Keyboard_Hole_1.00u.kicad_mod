@@ -1,14 +1,14 @@
 (footprint "SW_Keyboard_Hole_1.00u"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "617bf880-4b01-4b89-b540-9402e2f30b49")
+		(uuid "951c20bf-dde4-43a2-836a-33a59e8e521d")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(at 0 10.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "c983a7e9-99fd-4198-a4a4-a8eb54627548")
+		(uuid "e6e26a8a-4cb5-42d9-99da-5a76677598de")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e1e6fff6-46d8-4dfd-be3a-663f5fdb135b")
+		(uuid "c39d9eff-b7e5-4e48-8fc1-8beb26810d15")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b3909ed8-6183-43f8-8b83-428a518c4641")
+		(uuid "1825fdf1-59b4-4a7d-b8c6-df765d2d5d13")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -52,6 +52,7 @@
 			)
 		)
 	)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -9.525 -9.525)
 		(end 9.525 -9.525)
@@ -60,7 +61,7 @@
 			(type default)
 		)
 		(layer "Dwgs.User")
-		(uuid "49e4974a-ef2f-4aeb-81b8-e3e46b7bf67e")
+		(uuid "9e2d1d9e-5b30-4d82-bd59-6a569dad956d")
 	)
 	(fp_line
 		(start -9.525 9.525)
@@ -70,7 +71,7 @@
 			(type default)
 		)
 		(layer "Dwgs.User")
-		(uuid "fdef13b5-11e2-4965-90d5-f26f7e01b68d")
+		(uuid "83d04b4e-027b-40f4-a52c-69c677d3ccb1")
 	)
 	(fp_line
 		(start 9.525 9.525)
@@ -80,7 +81,7 @@
 			(type default)
 		)
 		(layer "Dwgs.User")
-		(uuid "fcace41f-6490-4662-986f-8a0f86458560")
+		(uuid "4df11d75-1d84-49d9-8905-2533154aa82f")
 	)
 	(fp_line
 		(start 9.525 9.525)
@@ -90,97 +91,97 @@
 			(type default)
 		)
 		(layer "Dwgs.User")
-		(uuid "e593f2dd-304c-4c36-a66f-2078d68dbc47")
+		(uuid "301ceba6-7c97-4705-a782-4c0cdf2a06cf")
 	)
 	(fp_line
-		(start -7.049978 -6.049978)
-		(end -7.049978 6.049978)
+		(start -7.024978 -6.02)
+		(end -7.024978 6.02)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "Edge.Cuts")
-		(uuid "5732f459-9587-4160-91a0-56b6ae20a9dc")
+		(uuid "0a4ce7c7-0bf3-40be-a331-4885f3f1e2f3")
 	)
 	(fp_line
-		(start -6.049978 -7.049978)
-		(end 6.049978 -7.049978)
+		(start -6.024978 7.024978)
+		(end 6.02 7.024978)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "Edge.Cuts")
-		(uuid "0b8e24fb-c1fd-4d29-aec8-21e80b77aa5c")
+		(uuid "ecaa90a6-35d2-4f66-8d70-e4518504c598")
 	)
 	(fp_line
-		(start -6.049978 7.049978)
-		(end 6.049978 7.049978)
+		(start -6.02 -7.024978)
+		(end 6.02 -7.024978)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "Edge.Cuts")
-		(uuid "75883c48-29ec-4649-9937-9857c966769b")
+		(uuid "9678367a-8b78-44e2-ac76-f5721f62fea6")
 	)
 	(fp_line
-		(start 7.049978 -6.049978)
-		(end 7.049978 6.049978)
+		(start 7.024978 -6.02)
+		(end 7.024978 6.02)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "Edge.Cuts")
-		(uuid "85a67faa-03fd-464a-b9e6-a3be50d31f8c")
+		(uuid "fde3b95a-48a9-46ea-a261-4b67795a4d55")
 	)
 	(fp_arc
-		(start -7.049978 -6.049978)
-		(mid -6.757085 -6.757085)
-		(end -6.049978 -7.049978)
+		(start -7.024978 -6.024978)
+		(mid -6.732085 -6.732085)
+		(end -6.024978 -7.024978)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "7ab67768-aa71-4feb-a40f-97511e681ee2")
+		(uuid "abc1ff4c-bf2f-401d-bfea-e3f8b493b2de")
 	)
 	(fp_arc
-		(start -6.049978 7.049978)
-		(mid -6.757085 6.757085)
-		(end -7.049978 6.049978)
+		(start -6.024978 7.024978)
+		(mid -6.732085 6.732085)
+		(end -7.024978 6.024978)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "807bf577-c692-4024-9ba7-6b0f971da2a0")
+		(uuid "91f22cd5-fb9a-4797-a908-ea3dfabe7223")
 	)
 	(fp_arc
-		(start 6.049978 -7.049978)
-		(mid 6.757085 -6.757085)
-		(end 7.049978 -6.049978)
+		(start 6.024978 -7.024978)
+		(mid 6.732085 -6.732085)
+		(end 7.024978 -6.024978)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "e44400b0-e639-40a3-97c9-1806162b2d24")
+		(uuid "0aa3d126-3b95-444f-90c5-3f9458a31e8b")
 	)
 	(fp_arc
-		(start 7.049978 6.049978)
-		(mid 6.757085 6.757085)
-		(end 6.049978 7.049978)
+		(start 7.024978 6.024978)
+		(mid 6.732085 6.732085)
+		(end 6.024978 7.024978)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "fb932677-e187-4d13-8463-56bfb116ec04")
+		(uuid "a5bb70c7-526c-46ae-9ef3-d7fce8c1fd18")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 7.5 8.25 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "cff866c0-199d-4a0f-ab42-c7304e25a930")
+		(uuid "10e37bc8-8353-4c00-85e2-9f569d6d3c6a")
 		(effects
 			(font
 				(size 1 1)
